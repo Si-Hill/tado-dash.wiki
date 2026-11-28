@@ -7,7 +7,7 @@ Tado Dash is a **companion app for [Tado CE](https://github.com/hiall-fyi/tado_c
 ## Requirements
 
 - Home Assistant 2026.11 or newer (it has the Marketplace built in)
-- [Tado CE](https://github.com/hiall-fyi/tado_ce) 4.6 installed and set up. Tado CE v5, currently in beta, is not supported yet.
+- [Tado CE](https://github.com/hiall-fyi/tado_ce) 4.6, or the v5 beta, installed and set up. Tado Dash 0.11.x works with Tado CE up to 5.0.0-beta.1. Tado CE 5.0.0-beta.2 renamed its Resume service, which needs **Tado Dash 1.0.0-beta.1** or later (a pre-release, which also works with 4.6 and the earlier betas).
 
 Installing is covered in the [README](https://github.com/Si-Hill/tado-dash#readme): add `Si-Hill/tado-dash` from the Marketplace with **Add from link**, then add **Tado Dash** under **Settings → Devices & services**.
 
